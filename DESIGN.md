@@ -172,6 +172,9 @@ A vermilion slip with black Deco caps ("Line-up folgt"), tilted -3°, for open f
 ### Map Panel
 A cream panel with black text and a black "Karte laden" button (vermilion on hover). The click replaces it with the Google Maps embed in greyscale. Keep this click-to-load pattern for every third-party embed.
 
+### Arrows and Icons
+Direction arrows are drawn SVG icons from the page sprite, never text glyphs or emoji: north-east (`#s-arr-ne`) for external links, south-east (`#s-arr-se`) for jumps within the page, up (`#s-arr-up`) for "Nach oben". They are 2px square-capped strokes in the current text colour (vermilion on line links), 0.78em square. The genre separators use the four-point star (`#s-spark`).
+
 ### Navigation
 Cream text links in the mast (Tickets, Programm, Anfahrt, plus Instagram ↗ on desktop), weight 600, vermilion on hover. The cream lettering sits on the left.
 
