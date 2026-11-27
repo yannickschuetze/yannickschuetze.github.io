@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T15:17:36.865Z",
+        "reason": "incumbent design: one Georgia italic word per headline is the documented accent in DESIGN.md Typography, not a hero face"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-27T15:17:36.880Z",
+        "reason": "incumbent design: Poster Paper #f5f1e5 is one of the four documented poster inks in DESIGN.md"
+      }
+    ]
+  }
+}
