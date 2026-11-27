@@ -152,7 +152,7 @@ Flat. Depth comes only from printing order: the beam behind the bolts, the plaqu
 Four round vermilion badges in a row under the genres, each holding one confirmed fact: **2 Tage · 1 Bühne · ab 3 € · Foodtrucks**. A big Deco numeral or price with a small caps caption; the fourth uses the star. Use emblems only for confirmed facts.
 
 ### Spotlight Stage
-The hero's centrepiece. The beam plays the festival film (`media/hero-video-compressed.mp4`), muted and looping, turned greyscale and multiplied onto vermilion, so it prints as a black-and-vermilion duotone. `media/buehnenblick.webp` is its poster frame. The film only loads and plays when the visitor allows motion and hasn't turned on data saving, and it pauses whenever the stage is off screen. A cream "Film anhalten / Film abspielen" button on the beam pauses and resumes it. Bolts strike in from both sides at the top, a stepped base sits at the bottom, and the date plaque sits on the beam. There is no separate film section.
+The hero's centrepiece. The beam plays the festival film (`media/stage-loop.mp4`, 568×320, 1.6 MB, on screens up to 800px; `media/stage-loop-540.mp4`, 960×540, on larger screens), muted and looping, turned greyscale and multiplied onto vermilion, so it prints as a black-and-vermilion duotone. `media/buehnenblick.webp` is its poster frame. The film only loads and plays when the visitor allows motion and hasn't turned on data saving, and it pauses whenever the stage is off screen. A cream "Film anhalten / Film abspielen" button on the beam pauses and resumes it. Bolts strike in from both sides at the top, a stepped base sits at the bottom, and the date plaque sits on the beam. There is no separate film section.
 
 ### Date Plaque
 A cream plaque with a black border and a cream outline, holding "Mai 2027" in Deco caps and "Genaues Datum folgt" as a small label while the exact day is open.
@@ -173,14 +173,14 @@ A vermilion slip with black Deco caps ("Line-up folgt"), tilted -3°, for open f
 A cream panel with black text and a black "Karte laden" button (vermilion on hover). The click replaces it with the Google Maps embed in greyscale. Keep this click-to-load pattern for every third-party embed.
 
 ### Arrows and Icons
-Direction arrows are drawn SVG icons from the page sprite, never text glyphs or emoji: north-east (`#s-arr-ne`) for external links, south-east (`#s-arr-se`) for jumps within the page, up (`#s-arr-up`) for "Nach oben". They are 2px square-capped strokes in the current text colour (vermilion on line links), 0.78em square. The genre separators use the four-point star (`#s-spark`).
+Icons come from Lucide (lucide.dev, ISC licence), copied into the page sprite rather than loaded from a CDN: arrow-up-right for external links, arrow-down-right for jumps within the page, arrow-up for "Nach oben", instagram on the follow buttons, and play / pause on the film button. They are 2px round-capped strokes in the current text colour (vermilion on line links), about 0.9em. Every icon also carries `width` and `height` attributes in the markup, so it stays small even before the stylesheet arrives. Never use text glyphs or emoji as icons. The genre separators use the four-point star (`#s-spark`).
 
 ### Navigation
 Cream text links in the mast (Tickets, Programm, Anfahrt, plus Instagram ↗ on desktop), weight 600, vermilion on hover. The cream lettering sits on the left.
 
 ### Motion
 - **Hero entrance (the one authored moment):** WISPA is stamped on letter by letter, FESTIVAL flips up, the sparkles pop in and keep twinkling slowly (paused off screen), and the vermilion copy slides out of register. Then the spotlight switches on from a thin line to the full beam, the bolts strike in from both edges, the emblems are stamped on one by one and the date plaque drops into place. With a mouse, the lettering and its vermilion copy follow the pointer at different depths; clicking the lettering stamps it on again.
-- **Scrolling:** bolt dividers draw in from their outer ends and their star pops; headings are pressed on left to right; text rises in; tickets slide in and settle at their tilt; the line-up slip slaps on; the map panel drops down; panel rules draw in. Every reveal finishes once its element is fully in view.
+- **Scrolling:** below the intro, elements are pasted in once as they come into view (IntersectionObserver, then a slow CSS transition of opacity, translate, rotate and scale: about 1–1.4s, ease-out, small staggers). Headings and text rise in, tickets slide in rotated and settle at their tilt, the line-up slip slaps on, the map panel rises, panel rules draw from the left and bolt dividers strike in from their outer ends while their star turns in. Nothing is tied to scroll position, so nothing stutters or stays half-revealed.
 - **Reduced motion and print:** no animation at all. Everything shows in its final state; print also hides background shapes and buttons.
 
 ## Do's and Don'ts
