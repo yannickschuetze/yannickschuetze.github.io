@@ -10,7 +10,7 @@ German-language static festival website (plain HTML/CSS, no build step). Visitor
 
 ## Users
 
-Indie, rock and alternative fans from the wider region who would travel to Deilinghoven for the lineup. They check whether the festival is worth the trip: when it is, who plays, how to get there and how to get a ticket.
+Indie, rock and alternative fans from the wider region who would travel to Deilinghofen for the lineup. They check whether the festival is worth the trip: when it is, who plays, how to get there and how to get a ticket.
 
 ## Product Purpose
 
@@ -18,15 +18,16 @@ Make the festival known to regional music fans and get them to the Jedermannswie
 
 ## Festival
 
-Two days in May 2027 at the Jedermannswiese in Deilinghoven. Indie, rock and alternative share one stage. Food trucks serve the festival.
+Two days in May 2027 at the Jedermannswiese in Deilinghofen. Indie, rock and alternative share one stage. Food trucks serve the festival.
 
 ## Positioning
 
-A small two-day festival on a meadow in Deilinghoven, with one stage for indie, rock and alternative bands.
+A small two-day festival on a meadow in Deilinghofen, with one stage for indie, rock and alternative bands.
 
 ## Capabilities and Constraints
 
-- Tickets: one day costs 3 €, both days cost 5 €. Where and when tickets are sold is not decided yet.
+- Tickets: one day costs 3 €, both days cost 5 €. Tickets are sold only on site at the festival; there is no online sale.
+- For young guests there will be workshops and play corners.
 - Instagram: https://www.instagram.com/wispae._v/ (@wispae._v).
 - The Google Maps embed loads only after the visitor clicks, because it sends data to Google.
 - Exact dates, artists and set times have not been supplied.

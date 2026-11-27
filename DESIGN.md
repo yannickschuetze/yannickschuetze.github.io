@@ -154,6 +154,9 @@ Four round vermilion badges in a row under the genres, each holding one confirme
 ### Spotlight Stage
 The hero's centrepiece. The beam plays the festival film (`media/stage-loop.mp4`, 568×320, 1.6 MB, on screens up to 800px; `media/stage-loop-540.mp4`, 960×540, on larger screens), muted and looping, turned greyscale and multiplied onto vermilion, so it prints as a black-and-vermilion duotone. `media/buehnenblick.webp` is its poster frame. The film only loads and plays when the visitor allows motion and hasn't turned on data saving, and it pauses whenever the stage is off screen. A cream "Film anhalten / Film abspielen" button on the beam pauses and resumes it. Bolts strike in from both sides at the top, a stepped base sits at the bottom, and the date plaque sits on the beam. There is no separate film section.
 
+### Halftone Cone
+Behind the hero, a wide spotlight cone falls from the top of the sheet through the lettering into the stage beam. It is drawn as a halftone of vermilion dots on black (two offset dot grids, 10px pitch), dense at the top and thinning out towards the bottom, so the light stays within the three inks. The genre line and the date-and-place line sit on small black label blocks so they stay readable over the dots. On load the cone opens from a thin line before the stage beam switches on; under reduced motion it is simply there.
+
 ### Date Plaque
 A cream plaque with a black border and a cream outline, holding "Mai 2027" in Deco caps and "Genaues Datum folgt" as a small label while the exact day is open.
 
